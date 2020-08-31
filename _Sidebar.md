@@ -1,1 +1,3 @@
-sidebar
+- Groupview
+ - step 1
+- Splitview
